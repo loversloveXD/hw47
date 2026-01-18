@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music and Buttons Learning Guide</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        h2 {
+            color: #555;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        code {
+            background-color: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <h1>MIT App Inventor: Music & Buttons Learning</h1>
+    
+    <div class="section">
+        <h2>Button Concepts</h2>
+        <p>Buttons are interactive UI elements that respond to user clicks.</p>
+        <ul>
+            <li><strong>Click Event:</strong> Triggered when user taps a button</li>
+            <li><strong>Properties:</strong> Text, color, width, height</li>
+            <li><strong>Methods:</strong> SetEnabled, ChangeColor</li>
+        </ul>
+        <button onclick="alert('Button clicked!')">Click Me!</button>
+    </div>
+    
+    <div class="section">
+        <h2>Music & Sound Concepts</h2>
+        <p>Sound components play audio files or generate tones.</p>
+        <ul>
+            <li><strong>Sound Component:</strong> Plays .wav or .mp3 files</li>
+            <li><strong>Speaker Component:</strong> Built-in device speaker</li>
+            <li><strong>Methods:</strong> Play, Pause, Stop</li>
+            <li><strong>Properties:</strong> Source (file path), Volume</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2>Interactive Demo</h2>
+        <button onclick="playSound()">Play Sound</button>
+        <button onclick="changeColor()">Change Color</button>
+        <p id="status">Status: Ready</p>
+    </div>
+    
+    <script>
+        function playSound() {
+            document.getElementById('status').textContent = 'Status: Sound playing...';
+        }
+        function changeColor() {
+            document.body.style.backgroundColor = '#' + Math.floor(Math.random()*16777215).toString(16);
+        }
+    </script>
+</body>
+</html>
